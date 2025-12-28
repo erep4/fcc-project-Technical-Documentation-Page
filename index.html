@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Technical Documentation Page</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <main id="main-doc">
+      <nav id="navbar">
+        <header>Сontent</header>
+        <ul>
+          <li><a class="nav-link" href="#The_Pulse_of_Progress">The Pulse of Progress</a></li>
+          <li><a class="nav-link" href="#From_Lever_to_Quantum_Bit">From Lever to Quantum Bit</a></li>
+          <li><a class="nav-link" href="#The_Double-Edged_Sword">The Double-Edged Sword</a></li>
+          <li><a class="nav-link" href="#The_Silent_Symphony_of_Interdependence">The Silent Symphony of Interdependence</a></li>
+          <li><a class="nav-link" href="#The_Uncharted_Territory_of_Mind_and_Machine">The Uncharted Territory of Mind and Machine</a></li>
+          <li><a class="nav-link" href="#Code_Examples">Code Examples</a></li>
+        </ul>        
+      </nav>
+      <section id="The_Pulse_of_Progress" class="main-section">
+        <header>The Pulse of Progress</header>
+        <p>Machines thrum with a purpose all their own. It’s in the low, steady vibration of a server farm, the silent, invisible ballet of data packets across continents, and the precise, hydraulic sigh of a robotic arm. This isn't just noise; it's the baseline rhythm of the modern world.</p> <p>Technology is the ever-accelerating pulse, a constant hum underpinning everything from the morning's automated coffee brew to the global financial networks that never sleep. We've woven this mechanical heartbeat so deeply into our lives that its absence would feel like a sudden, deafening silence.</p>
+      </section>
+      <section id="From_Lever_to_Quantum_Bit" class="main-section">
+        <header>From Lever to Quantum Bit</header>
+        <p>Our story began with the application of force—a rock, a lever, a wheel. It was physics made tangible, an extension of muscle. For millennia, technology was about overcoming physical limitations. Then came the subtler arts: the manipulation of steam, the harnessing of electricity, the splitting of the atom.</p> <p>Each leap transformed matter and energy. But the true fracture in time was the move from the analog to the digital, from gears to logic gates. Now, we stand at the precipice of the next paradigm, where quantum bits defy classical logic, and biotechnology blurs the line between the grown and the manufactured. The trajectory is clear: we are building tools that move from amplifying our bodies to augmenting, and perhaps one day, transcending our minds.</p>
+      </section>
+      <section id="The_Double-Edged_Sword" class="main-section">
+        <header>The Double-Edged Sword</header>
+        <p>Yet, every tool carries the shadow of its purpose. The same network that democratizes knowledge also amplifies disinformation. The camera phone that documents injustice can also be an instrument of surveillance. The social platform designed for connection often breeds comparison and isolation.</p> <p>Our creations hold a mirror to our own contradictions. Automation liberates us from drudgery but threatens economic displacement; medical advances extend life but present profound ethical dilemmas. Technology is neutral in its essence, but achingly human in its application, magnifying both our genius and our flaws on a global scale.</p>
+      </section>
+      <section id="The_Silent_Symphony_of_Interdependence" class="main-section">
+        <header>The Silent Symphony of Interdependence</header>
+        <p>Modern technology is a symphony where no instrument plays alone. Consider a single smartphone: it is geology (mined minerals), chemistry (battery electrolytes), physics (semiconductor theory), software engineering (millions of lines of code), design philosophy, and global logistics, all condensed into a slab of glass and metal.</p> <p>It requires satellites in orbit, undersea cables, and vast, power-hungry data centers to function fully. This intricate interdependence is our new ecosystem. A disruption in a microchip factory in one country stalls car production in another. We are all now deeply embedded in this fragile, brilliant web.</p>
+      </section>
+      <section id="The_Uncharted_Territory_of_Mind_and_Machine" class="main-section">
+        <header>The Uncharted Territory of Mind and Machine</header>
+        <p>The frontier is no longer geographic; it is cognitive and biological. We are developing technology that learns, adapts, and creates—artificial intelligence that doesn't just follow instructions but generates novel outcomes. We are building interfaces that translate neural activity into digital commands, promising a future where thought and action merge with machinery.</p> <p>This moves us from users of tools to collaborators with systems of our own creation. The central question is shifting from "What can we build?" to "What should we build, and what does it mean to be human in a world shared with our own intelligent progeny?" The adventure is no longer outward, but inward and onward, into the very fabric of consciousness and reality.</p>
+      </section>
+      <section id="Code_Examples" class="main-section">
+        <header>Code Examples</header>
+        <ul>
+          <li>SQL</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>C</li>
+          <li>Rust</li>
+        </ul>
+        <p>The Elegance of Declarative Style (SQL) <code></br>-- Find the 5 most active users from the last month
+SELECT user_id, COUNT(*) as post_count
+FROM posts
+WHERE created_at >= DATE_SUB(NOW(), INTERVAL 1 MONTH)
+GROUP BY user_id
+ORDER BY post_count DESC
+LIMIT 5;</code></p>
+<p>The Power of Functional Transformation (JavaScript)</br><code>// Transform an array by filtering and mapping data</br>
+const numbers = [1, 2, 3, 4, 5, 6];</br>
+const result = numbers</br>
+  .filter(n => n % 2 === 0)    // Take only even numbers [2, 4, 6]</br>
+  .map(n => n * n)             // Square each one [4, 16, 36]</br>
+  .reduce((sum, n) => sum + n, 0); // Sum them up -> 56</br>
+</br>
+console.log(result); // 56</code></p>
+<p>Simplicity and Expressiveness for Automation (Python)</br><code># Read a log file, find all errors, and prepare a report</br>
+import re</br>
+</br>
+def find_errors(log_file_path):</br>
+    """Extract all ERROR messages from a log file."""</br>
+    error_pattern = r"ERROR: (.*)"</br>
+    errors = []</br>
+    with open(log_file_path, 'r') as file:</br>
+        for line in file:</br>
+            match = re.search(error_pattern, line)</br>
+            if match:</br>
+                errors.append(match.group(1))</br>
+    return errors</br>
+</br>
+# Usage is intuitive: results = find_errors("app.log")</code></p>
+<p>Systems Programming and Explicit Control (C)</br><code>// Manual memory management: copying a string </br>
+#include <stdio.h></br>
+#include <stdlib.h></br>
+#include <string.h></br>
+</br>
+char* copy_string(const char* source) {</br>
+    if (source == NULL) return NULL;</br>
+    </br>
+    // 1. Allocate the exact block of memory for the string + null terminator</br>
+    char* copy = malloc(strlen(source) + 1);</br>
+    </br>
+    // 2. Check if allocation succeeded (the system can say no)</br>
+    if (copy == NULL) {</br>
+        fprintf(stderr, "Memory allocation failed!\n");</br>
+        exit(1);</br>
+    }</br>
+    </br>
+    // 3. Perform the byte-by-byte copy</br>
+    strcpy(copy, source);</br>
+    return copy; // Caller MUST later call free() on this pointer.</br>
+}</code></p>
+<p>Abstraction with Memory Safety (Rust)</br><code>// Safe resource management through Ownership and Borrowing
+fn process_data() -> Result<String, String> {</br>
+    let data = String::from("Important data"); // `data` owns the string.</br>
+    </br>
+    // Pass an immutable reference (a "borrow") to the function.</br>
+    let result = some_operation(&data)?;</br>
+    // `data` is still valid here because we didn't give ownership away.</br>
+    </br>
+    Ok(result) // Ownership of the result is transferred to the caller.</br>
+}</br>
+</br>
+fn some_operation(s: &str) -> Result<String, String> {</br>
+    if s.is_empty() {</br>
+        return Err("Data is empty!".into());</br>
+    }</br>
+    Ok(s.to_uppercase())</br>
+}</code></p>
+      </section>
+    </main>
+  </body>
+</html>
